@@ -68,7 +68,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=narendrakalam2001&show_icons=true&theme=radical&hide_border=true" width="48%" />
+<img src="https://github-readme-stats-eight-lyart.vercel.app/api?username=narendrakalam2001&show_icons=true&theme=radical&hide_border=true" width="48%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=narendrakalam2001&theme=radical&hide_border=true" width="48%" />
 </p>
 
