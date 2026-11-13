@@ -23,18 +23,17 @@
 
 ### 🏆 Featured Projects
 
-| Project | Domain | Champion Model | Key Metric |
+| Project | Domain | Model | Key Metric |
 |---|---|---|---|
-| [Credit Risk Prediction](https://github.com/narendrakalam2001/credit-risk-decision-engine-mlops) | BFSI / Lending | LightGBM | F1 = 0.9741 · ROC-AUC = 0.9991 |
-| [Credit Card Fraud Detection](https://github.com/narendrakalam2001/fraud-detection-ml-system) | BFSI / Fintech | ExtraTrees | F1 = 0.8962 · 284K transactions |
-| [Customer Churn Prediction](https://github.com/narendrakalam2001/telco-churn-prediction-mlops) | Telecom / BFSI | CatBoost | F1 = 0.634 · Recall = 0.7312 |
-| [House Price Prediction](https://github.com/narendrakalam2001/house-price-prediction-mlops) | Real Estate | CatBoost | R² = 0.9053 · RMSE = $20,128 |
-| [Store Sales Forecasting](https://github.com/narendrakalam2001/store-sales-forecasting-mlops) | Retail | LightGBM Ensemble | R² = 0.9761 |
-| [Energy Demand Forecasting](https://github.com/narendrakalam2001/energy-demand-forecasting-mlops) | Energy / Utilities | ElasticNet | R² = 0.9759 · RMSE = 712 MW |
-| [Stock Price & Risk Forecasting](https://github.com/narendrakalam2001/stock-risk-forecasting-mlops) | Fintech | Ridge | Sharpe = 0.80 · DirAcc = 53.44% |
-| [Resume Screener AI](https://github.com/narendrakalam2001/resume-screener-ai-mlops) | HR Tech / NLP | LightGBM | F1 = 0.7608 · Top-3 = 0.9416 |
+| [DriveGuard AI](https://github.com/narendrakalam2001/driveguard-ai) | Computer Vision / Smart Cities | YOLOv8m + DeepSORT + Gemini RAG | mAP@0.5 = 0.680 · 364 tests |
+| [AI Loan Underwriting Platform](https://github.com/narendrakalam2001/ai-loan-underwriting-platform) | BFSI | XGBoost (credit + fraud) | ROC-AUC 0.858 / 0.955 · 242 tests |
+| [CineMatch Pro](https://github.com/narendrakalam2001/cinematch-pro) | Media Tech | SVD + TF-IDF + SBERT · CLIP · RoBERTa | RMSE 0.8005 · Acc 94.26% |
+| [MathVision AI](https://github.com/narendrakalam2001/mathvision-ai) | EdTech / CV | TrOCR-large + SymPy | CER 0.138 · 350/350 solved |
+| [AgriSense AI](https://github.com/narendrakalam2001/agrisense-ai) | AgriTech | EfficientNetB3 | Acc 98.44% · 38 classes |
+| [BC5CDR Clinical NER](https://github.com/narendrakalam2001/bc5cdr-clinical-ner-mlops) | Biomedical NLP | BioBERT | F1 = 0.8847 |
+| [HR Policy Chatbot](https://github.com/narendrakalam2001/HR-Policy-Intelligence-Chatbot) | GenAI / RAG | Gemini + ChromaDB | 30/30 tests |
 
-📌 *More projects (NLP, Computer Vision, Deep Learning) in progress — check [pinned repos](https://github.com/narendrakalam2001?tab=repositories) for the latest.*
+📌 All 31 projects: see repositories tab — Credit Risk, Fraud, Churn, House Price, Sales/Energy/Stock forecasting, Resume Screener, ABSA, Fake News, Topic Modeling, Chest X-Ray, Object Detection, Emotion, Segmentation, MBA, Recommender, Readmission, Attrition, MNIST-from-scratch, Insurance, Cross-Sell, Ride Fare, BI/SQL.
 
 ---
 
