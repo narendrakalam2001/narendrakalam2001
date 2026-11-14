@@ -33,9 +33,9 @@
 | [AgriSense AI](https://github.com/narendrakalam2001/agrisense-ai) | AgriTech | EfficientNetB3 | Acc 98.44% · 38 classes |
 | [HR Policy Chatbot](https://github.com/narendrakalam2001/HR-Policy-Intelligence-Chatbot) | GenAI / RAG | Gemini + ChromaDB | 30/30 tests |
 | [BC5CDR Clinical NER](https://github.com/narendrakalam2001/bc5cdr-clinical-ner-mlops) | Biomedical NLP | BioBERT | F1 = 0.8847 |
-| [Credit Risk Prediction](https://github.com/narendrakalam2001/credit-risk-decision-engine-mlops) | BFSI / Lending | LightGBM (calibrated) | ROC-AUC 0.9991 · 5-fold CV F1 0.9135 |
+| [Credit Card Fraud Detection](https://github.com/narendrakalam2001/fraud-detection-ml-system) | BFSI / Fintech | ExtraTrees | F1 0.8962 · PR-AUC 0.8817 · 284K transactions |
 
-📌 **All 31 projects:** see the repositories tab — Fraud, Churn, House Price, Sales / Energy / Stock forecasting, Resume Screener, ABSA, Fake News, Topic Modeling, Chest X-Ray, Object Detection, Emotion Recognition, Customer Segmentation, Market Basket, Recommender, Readmission, Attrition, MNIST-from-scratch, Insurance, Cross-Sell, Ride Fare, BI / SQL.
+📌 **All 31 projects:** see the repositories tab — Credit Risk, Churn, House Price, Sales / Energy / Stock forecasting, Resume Screener, ABSA, Fake News, Topic Modeling, Chest X-Ray, Object Detection, Emotion Recognition, Customer Segmentation, Market Basket, Recommender, Readmission, Attrition, MNIST-from-scratch, Insurance, Cross-Sell, Ride Fare, BI / SQL.
 
 🌐 Portfolio: [narendrakalam2001.github.io](https://narendrakalam2001.github.io)
 
