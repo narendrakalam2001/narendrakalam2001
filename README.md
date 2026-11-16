@@ -3,7 +3,6 @@
 <h3 align="center">Data Scientist | ML Engineer | Building Production-Grade ML Systems</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NASSCOM-Gold%20Medalist-success?style=flat-square" alt="NASSCOM Gold Medalist"/>
   <img src="https://img.shields.io/badge/MSc-Computer%20Science-blue?style=flat-square" alt="MSc Computer Science"/>
   <img src="https://img.shields.io/badge/Open%20To-Work-red?style=flat-square" alt="Open To Work"/>
   <img src="https://img.shields.io/badge/Projects-31-orange?style=flat-square" alt="Projects 31"/>
@@ -14,7 +13,6 @@
 ### 🚀 About Me
 
 - 🎓 MSc Computer Science graduate (CGPA 7.20) — Dr. Babasaheb Ambedkar Marathwada University
-- 🥇 NASSCOM Gold Medalist ×2 — Full Stack Data Science & AI, and Full Stack Python Development
 - 🏗️ Built **31 production-grade, end-to-end ML systems** — not notebooks, but full MLOps pipelines
 - 🔧 Every project ships with: FastAPI serving, Streamlit monitoring dashboards, Champion-Challenger model governance (3-gate promotion), SHAP explainability, PSI drift monitoring, MLflow tracking, Docker + GitHub Actions CI/CD
 - 🌐 Domains covered: BFSI, healthcare, retail, computer vision, NLP, recommender systems, GenAI / RAG
