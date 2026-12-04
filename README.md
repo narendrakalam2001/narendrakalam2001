@@ -28,8 +28,8 @@
 | [AI Loan Underwriting Platform](https://github.com/narendrakalam2001/ai-loan-underwriting-platform) | BFSI | XGBoost (credit + fraud) | ROC-AUC 0.858 / 0.955 · 242 tests |
 | [CineMatch Pro](https://github.com/narendrakalam2001/cinematch-pro) | Media Tech | SVD + TF-IDF + SBERT · CLIP · RoBERTa | RMSE 0.8005 · Acc 94.26% |
 | [MathVision AI](https://github.com/narendrakalam2001/mathvision-ai) | EdTech / CV | TrOCR-large + SymPy | CER 0.138 · 350/350 solved |
-| [AgriSense AI](https://github.com/narendrakalam2001/agrisense-ai) | AgriTech | EfficientNetB3 | Acc 98.44% · 38 classes |
-| [HR Policy Chatbot](https://github.com/narendrakalam2001/HR-Policy-Intelligence-Chatbot) | GenAI / RAG | Gemini + ChromaDB | 30/30 tests |
+| [AgriSense AI](https://github.com/narendrakalam2001/agrisense-ai) | AgriTech | EfficientNetB3 | Acc 98.44% · 38 classes · AWS Lambda API |
+| [HR Policy Chatbot](https://github.com/narendrakalam2001/HR-Policy-Intelligence-Chatbot) | GenAI / RAG | Gemini + ChromaDB + LangGraph | RAGAS faithfulness 0.777 · 79 tests |
 | [BC5CDR Clinical NER](https://github.com/narendrakalam2001/bc5cdr-clinical-ner-mlops) | Biomedical NLP | BioBERT | F1 = 0.8847 |
 | [Credit Card Fraud Detection](https://github.com/narendrakalam2001/fraud-detection-ml-system) | BFSI / Fintech | ExtraTrees | F1 0.8962 · PR-AUC 0.8817 · 284K transactions |
 
@@ -66,6 +66,12 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Cloud & Agents**
+![AWS](https://img.shields.io/badge/AWS-Lambda%20%7C%20ECR-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![RAGAS](https://img.shields.io/badge/RAGAS-8A2BE2?style=flat-square)
 
 **Explainability & Analysis**
 ![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
