@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Narendra Kalam 👋</h1>
 
-<h3 align="center">Data Scientist | ML Engineer | Building Production-Grade ML Systems</h3>
+<h3 align="center">Data Scientist | AI/ML Engineer | Building Production-Grade ML Systems</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MSc-Computer%20Science-blue?style=flat-square" alt="MSc Computer Science"/>
@@ -16,7 +16,7 @@
 - 🏗️ Built **31 production-grade, end-to-end ML systems** — not notebooks, but full MLOps pipelines
 - 🔧 Every project ships with: FastAPI serving, Streamlit monitoring dashboards, Champion-Challenger model governance (3-gate promotion), SHAP explainability, PSI drift monitoring, MLflow tracking, Docker + GitHub Actions CI/CD
 - 🌐 Domains covered: BFSI, healthcare, retail, computer vision, NLP, recommender systems, GenAI / RAG
-- 💼 Open to **Data Scientist / ML Engineer** roles
+- 💼 Open to **Data Scientist / AI/ML Engineer** roles
 
 ---
 
